@@ -1,0 +1,13 @@
+{
+  "name": "tonov-username-bot",
+  "version": "1.0.0",
+  "description": "Tonov Username Search Bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "grammy": "^1.21.0",
+    "axios": "^1.6.0"
+  }
+}
